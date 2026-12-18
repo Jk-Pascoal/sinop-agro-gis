@@ -10,7 +10,7 @@ Para evitar conflitos de versões e garantir o isolamento das bibliotecas geoesp
 
 1. Abra o terminal (PowerShell ou CMD) na pasta raiz do projeto:
    ```powershell
-   cd C:\Users\Administrador\Documents\Projeto-SINOP
+   cd sinop-agro-gis
    ```
 
 2. Crie o ambiente virtual:
@@ -34,7 +34,7 @@ Para evitar conflitos de versões e garantir o isolamento das bibliotecas geoesp
 
 ## 📦 2. Instalação de Dependências
 
-Com o ambiente virtual ativado, instale todas as dependências requeridas utilizando o arquivo [requirements.txt](file:///C:/Users/Administrador/Documents/Projeto-SINOP/requirements.txt):
+Com o ambiente virtual ativado, instale todas as dependências requeridas utilizando o arquivo [requirements.txt](../requirements.txt):
 
 ```powershell
 pip install --upgrade pip
@@ -56,13 +56,13 @@ Os notebooks estão numerados cronologicamente na pasta `notebooks/`. Para execu
    ```
 
 2. O navegador padrão será aberto na interface do Jupyter. Navegue até a pasta `notebooks/` e execute-os na seguinte ordem recomendada:
-   - [01_processamento.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/01_processamento.ipynb): Limpeza preliminar e validação.
-   - [02_analise_espacial.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/02_analise_espacial.ipynb): Recorte territorial e geração do shapefile de Sinop.
-   - [03_visualizacao.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/03_visualizacao.ipynb): Renderização do mapa interativo interativo web.
-   - [04_dados_reais_mapbiomas.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/04_dados_reais_mapbiomas.ipynb): Leitura de estatísticas de cobertura do solo.
-   - [05_producao_ibge_sidra.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/05_producao_ibge_sidra.ipynb): Análise histórica das safras de soja e milho.
-   - [06_analise_temporal.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/06_analise_temporal.ipynb): Correlação espacial, taxas de expansão agrícola e desmatamento.
-   - [07_logistica_infraestrutura.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/07_logistica_infraestrutura.ipynb): Métricas viárias e densidade de escoamento logístico.
+   - [01_processamento.ipynb](../notebooks/01_processamento.ipynb): Limpeza preliminar e validação.
+   - [02_analise_espacial.ipynb](../notebooks/02_analise_espacial.ipynb): Recorte territorial e geração do shapefile de Sinop.
+   - [03_visualizacao.ipynb](../notebooks/03_visualizacao.ipynb): Renderização do mapa interativo interativo web.
+   - [04_dados_reais_mapbiomas.ipynb](../notebooks/04_dados_reais_mapbiomas.ipynb): Leitura de estatísticas de cobertura do solo.
+   - [05_producao_ibge_sidra.ipynb](../notebooks/05_producao_ibge_sidra.ipynb): Análise histórica das safras de soja e milho.
+   - [06_analise_temporal.ipynb](../notebooks/06_analise_temporal.ipynb): Correlação espacial, taxas de expansão agrícola e desmatamento.
+   - [07_logistica_infraestrutura.ipynb](../notebooks/07_logistica_infraestrutura.ipynb): Métricas viárias e densidade de escoamento logístico.
 
 ---
 
@@ -72,7 +72,7 @@ O arquivo de projeto do QGIS está localizado em `qgis_project/Projeto-SINOP.qgz
 
 1. Abra o software **QGIS** (versão 3.22 LTR ou superior recomendada).
 2. Vá ao menu superior `Projeto` > `Abrir...` (ou atalho `Ctrl + O`).
-3. Navegue até a pasta [qgis_project/](file:///C:/Users/Administrador/Documents/Projeto-SINOP/qgis_project/) e selecione o arquivo `Projeto-SINOP.qgz`.
+3. Navegue até a pasta [qgis_project/](../qgis_project/) e selecione o arquivo `Projeto-SINOP.qgz`.
 4. As camadas de vetores municipais e rasters do MapBiomas serão carregadas automaticamente.
    *Nota:* As camadas estão configuradas com caminhos relativos ao arquivo do projeto. Como movemos o projeto para a pasta `qgis_project/`, o QGIS resolverá os caminhos apontando corretamente para as subpastas em `../data/`.
 
@@ -88,7 +88,7 @@ O arquivo de projeto do QGIS está localizado em `qgis_project/Projeto-SINOP.qgz
 >    ```powershell
 >    python scripts/download_dados.py
 >    ```
-> 2. Para obter os recortes raster originais do MapBiomas e as séries detalhadas do IBGE, siga as instruções em [scripts/guia_download_manual.py](file:///C:/Users/Administrador/Documents/Projeto-SINOP/scripts/guia_download_manual.py) ou execute:
+> 2. Para obter os recortes raster originais do MapBiomas e as séries detalhadas do IBGE, siga as instruções em [scripts/guia_download_manual.py](../scripts/guia_download_manual.py) ou execute:
 >    ```powershell
 >    python scripts/guia_download_manual.py
 >    ```

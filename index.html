@@ -146,7 +146,7 @@ footer .note{font-size:0.84rem;color:var(--ink-dim);max-width:580px;margin:20px 
   </div>
   <div class="kpi">
     <div class="label">Correlação floresta × soja</div>
-    <div class="val amber">−0,984</div>
+    <div class="val amber">−0,9937</div>
     <div class="delta amber">Pearson · transição direta</div>
     <div class="spark" style="background:linear-gradient(90deg,var(--soy),var(--forest))"></div>
   </div>
@@ -174,7 +174,7 @@ footer .note{font-size:0.84rem;color:var(--ink-dim);max-width:580px;margin:20px 
       <div class="card">
         <h3 style="color:var(--forest); margin-bottom:12px;">📝 Sumário Executivo</h3>
         <p style="font-size:0.95rem; color:var(--ink-soft); line-height:1.6;">
-          Em 24 anos, Sinop-MT consolidou uma transição territorial marcada pela substituição de floresta por soja. Em 2024, a soja ocupa 42,6% do território municipal, enquanto a floresta remanescente representa 36,2%. A correlação de Pearson entre floresta e soja é de -0,984, indicando uma dinâmica quase espelhada entre retração florestal e expansão agrícola. A análise logística também revela 1.842 km de malha viária mapeada com o OpenStreetMap via Geofabrik, com forte dependência de estradas de terra, criando oportunidades para análises de rede, custo de escoamento e priorização de infraestrutura.
+          Em 24 anos, Sinop-MT consolidou uma transição territorial marcada pela substituição de floresta por soja. Em 2024, a soja ocupa 42,6% do território municipal, enquanto a floresta remanescente representa 36,2%. A correlação de Pearson entre floresta e soja é de -0,9937, indicando uma dinâmica quase espelhada entre retração florestal e expansão agrícola. A análise logística também revela 1.842 km de malha viária principal filtrada com o OpenStreetMap via Geofabrik, com forte dependência de estradas de terra, criando oportunidades para análises de rede, custo de escoamento e priorização de infraestrutura.
         </p>
       </div>
     </div>
@@ -196,7 +196,7 @@ footer .note{font-size:0.84rem;color:var(--ink-dim);max-width:580px;margin:20px 
         <div class="chart-box" style="height:200px"><canvas id="chDonut"></canvas></div>
         <div class="insight" style="margin-top:20px">
           <span class="ico">⚖️</span>
-          <p><b>Proporção soja/floresta: 1,17×.</b> Para cada hectare de floresta nativa, já há 1,2 ha de soja. A área urbana (2,2%) é menor que a de rios e lagos (3,4%).</p>
+          <p><b>Proporção soja/floresta: 1,17×.</b> Para cada hectare da classe Forest (agregada), já há 1,2 ha de soja. A área urbana (2,2%) é menor que a de rios e lagos (3,4%).</p>
         </div>
       </div>
     </div>
@@ -207,7 +207,7 @@ footer .note{font-size:0.84rem;color:var(--ink-dim);max-width:580px;margin:20px 
 <section>
   <div class="wrap reveal">
     <div class="sec-head"><span class="sec-num">02</span><h2>A Transição do Uso do Solo (2000–2024)</h2></div>
-    <p class="sec-desc">Em 24 anos, Sinop-MT trocou floresta por soja em ritmo quase perfeitamente espelhado. A correlação de Pearson de <b>−0,9841</b> entre as duas curvas é uma das relações mais fortes observáveis em dados ambientais reais — a floresta perdeu 114.321 ha (−46,9%) enquanto a soja cresceu 137.852 ha (+430,8%), chegando a ocupar 5,3× a área de 2000.</p>
+    <p class="sec-desc">Em 24 anos, As séries transcritas de formação florestal e soja se movem em sentidos opostos. A correlação de Pearson de <b>−0,9937</b> entre as duas curvas é calculada sobre 25 valores anuais transcritos, sem demonstrar causalidade — a floresta perdeu 114.321 ha de formação florestal (−46,9%) enquanto a soja cresceu 137.852 ha (+430,8%), chegando a ocupar 5,3× a área de 2000.</p>
     <div class="grid2">
       <div class="card">
         <h3>Floresta vs. Soja — área (ha)</h3>
@@ -280,7 +280,7 @@ footer .note{font-size:0.84rem;color:var(--ink-dim);max-width:580px;margin:20px 
 <section>
   <div class="wrap reveal">
     <div class="sec-head"><span class="sec-num">05</span><h2>Infraestrutura de Escoamento</h2></div>
-    <p class="sec-desc">A malha viária recortada do OpenStreetMap via Geofabrik revela a anatomia logística em Sinop-MT: <b>1.842,15 km</b> de vias, dois terços em estradas de terra que conectam fazendas ao eixo da <b>BR-163</b> (63,9 km de eixo municipal, correspondendo a 81,21 km de feições OSM) — a artéria de escoamento aos portos do Norte.</p>
+    <p class="sec-desc">A malha viária recortada do OpenStreetMap via Geofabrik revela a anatomia logística em Sinop-MT: <b>1.842,15 km</b> de vias, dois terços em estradas de terra que conectam fazendas ao eixo da <b>BR-163</b> (72,82 km de eixo municipal, correspondendo a 81,21 km de feições OSM) — a artéria de escoamento aos portos do Norte.</p>
     <div class="grid2">
       <div class="card">
         <h3>Composição da malha viária</h3>
@@ -290,7 +290,7 @@ footer .note{font-size:0.84rem;color:var(--ink-dim);max-width:580px;margin:20px 
       <div class="card" style="display:flex;flex-direction:column;justify-content:center">
         <h3 style="margin-bottom:18px">Métricas-chave</h3>
         <div class="tiles">
-          <div class="tile"><div class="t-val">63,9<span style="font-size:0.9rem">km</span></div><div class="t-lab">BR-163 no município (eixo)</div></div>
+          <div class="tile"><div class="t-val">72,82<span style="font-size:0.9rem">km</span></div><div class="t-lab">BR-163 no município (eixo)</div></div>
           <div class="tile"><div class="t-val">0,462</div><div class="t-lab">densidade km/km²</div></div>
           <div class="tile"><div class="t-val">6.394</div><div class="t-lab">segmentos de via</div></div>
         </div>
@@ -474,7 +474,7 @@ footer .note{font-size:0.84rem;color:var(--ink-dim);max-width:580px;margin:20px 
       <div class="dec-col">
         <h3 style="color:var(--danger)"><span style="font-size:1.1rem">⚠️</span> Limitações do Case</h3>
         <ul class="dec-list">
-          <li>A correlação linear de Pearson de -0,984 indica substituição espacial, mas correlação não implica causalidade isolada.</li>
+          <li>O coeficiente de Pearson (-0,9937) descreve a associação nas 25 observações anuais transcritas; não prova conversão espacial direta ou causalidade.</li>
           <li>A resolução espacial de 30 m do MapBiomas Collection 10.1 pode suavizar feições muito delgadas no território.</li>
           <li>A classe dominante do pixel de 30m oculta usos secundários rápidos, como o cultivo da safrinha de milho.</li>
           <li>A malha viária do OpenStreetMap via Geofabrik pode apresentar pequenas incompletudes ou defasagens em áreas rurais.</li>
@@ -570,7 +570,7 @@ const tSoy=[32000,89100,137600,160100,168100,169852];
 new Chart(document.getElementById('chTemporal'),{
   type:'line',
   data:{labels:tYears,datasets:[
-    {label:'Floresta (ha)',data:tForest,borderColor:C.forest,backgroundColor:'rgba(22,163,74,0.12)',fill:true,tension:.3,pointRadius:3,pointBackgroundColor:C.forest,borderWidth:2.5},
+    {label:'Formação florestal (ha)',data:tForest,borderColor:C.forest,backgroundColor:'rgba(22,163,74,0.12)',fill:true,tension:.3,pointRadius:3,pointBackgroundColor:C.forest,borderWidth:2.5},
     {label:'Soja (ha)',data:tSoy,borderColor:C.soy,backgroundColor:'rgba(192,132,252,0.10)',fill:true,tension:.3,pointRadius:3,pointBackgroundColor:C.soy,borderWidth:2.5},
   ]},
   options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},

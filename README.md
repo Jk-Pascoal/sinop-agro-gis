@@ -2,7 +2,7 @@
 
 ## 📊 Ficha Técnica do Projeto
 * **Município:** Sinop-MT (Código IBGE: 5107909)
-* **Área Territorial:** 3.990,3 km² / 399.086 ha
+* **Área Territorial:** 3.990,3 km² (vetor IBGE); área tabulada MapBiomas: 399.086 ha.
 * **Série Analisada (Uso do Solo):** 2000–2024
 * **Produção Agrícola:** IBGE/SIDRA PAM 2010–2023
 * **Fonte do Uso do Solo:** MapBiomas Collection 10.1 (Resolução: 30 m)
@@ -18,19 +18,21 @@ Como a expansão agrícola alterou o território de Sinop-MT entre 2000 e 2024, 
 ---
 
 ## 📝 Sumário Executivo
-Em 24 anos, Sinop-MT consolidou uma transição territorial marcada pela substituição de floresta por soja. Em 2024, a soja ocupa 42,6% do território municipal, enquanto a floresta remanescente representa 36,2%. A correlação de Pearson entre floresta e soja é de -0,984, indicando uma dinâmica quase espelhada entre retração florestal e expansão agrícola. A análise logística também revela 1.842 km de malha viária mapeada, com forte dependência de estradas de terra, criando oportunidades para análises de rede, custo de escoamento e priorização de infraestrutura.
+Em 24 anos, Sinop-MT consolidou uma transição territorial marcada pela substituição de floresta por soja. Em 2024, a soja ocupa 42,6% do território municipal, enquanto a floresta remanescente representa 36,2%. A correlação de Pearson entre floresta e soja é de -0,9937, indicando uma dinâmica quase espelhada entre retração florestal e expansão agrícola. A análise logística também revela 1.842 km de malha viária principal filtrada, com forte dependência de estradas de terra, criando oportunidades para análises de rede, custo de escoamento e priorização de infraestrutura.
 
 ---
 
 ## 🏆 Principais Insights
+
+Confira o [dashboard](https://jk-pascoal.github.io/sinop-agro-gis/), o [case de portfólio](PORTFOLIO_CASE.md) e as [fontes e limitações](docs/limitations.md). O coeficiente de Pearson foi recalculado a partir dos 25 pares anuais publicados em `scripts/generate_notebook_06.py` (não de uma nova extração independente do MapBiomas). A classe agregada Forest não é a mesma que Forest Formation. A extensão viária principal filtrada é distinta da extensão bruta OSM.
 * **Soja no território em 2024:** 42,6% (169.852 ha).
-* **Floresta remanescente em 2024:** 36,2% (129.179 ha).
-* **Correlação floresta × soja:** -0,984 (relação espelhada).
-* **Floresta perdeu 114.321 ha** entre 2000 e 2024.
+* **Floresta remanescente em 2024:** 36,2% (144.652 ha na classe Forest; formação florestal: 129.179 ha, 32,4%).
+* **Correlação floresta × soja:** -0,9937 (relação espelhada).
+* **Floresta perdeu 114.321 ha de formação florestal** entre 2000 e 2024.
 * **Soja cresceu 137.852 ha** entre 2000 e 2024.
 * **Malha viária mapeada:** 1.842 km.
 * **6.394 segmentos de via** identificados.
-* **63,9 km da BR-163** dentro do município.
+* **72,82 km da BR-163** dentro do município.
 * **66,7% das vias** são estradas de terra.
 * O milho safrinha cresce na mesma terra da soja após a primeira colheita, explicando a aparente diferença entre área mapeada e produção.
 
@@ -164,7 +166,7 @@ Para recuperar as malhas viárias e limites geográficos automáticos:
 ```powershell
 python scripts/download_dados.py
 ```
-*Consulte o guia interativo [scripts/guia_download_manual.py](file:///C:/Users/Administrador/Documents/Projeto-SINOP/scripts/guia_download_manual.py) para o download das tabelas de dados agrícolas e rasters do MapBiomas Collection 10.1.*
+*Consulte o guia interativo [scripts/guia_download_manual.py](scripts/guia_download_manual.py) para o download das tabelas de dados agrícolas e rasters do MapBiomas Collection 10.1.*
 
 ### 3. Rodar as Análises
 Abra o Jupyter e execute os notebooks na ordem numérica:
@@ -173,14 +175,13 @@ jupyter notebook notebooks/
 ```
 
 ### 4. Abrir no QGIS
-Inicie o QGIS e carregue o arquivo de projeto [qgis_project/Projeto-SINOP.qgz](file:///C:/Users/Administrador/Documents/Projeto-SINOP/qgis_project/Projeto-SINOP.qgz).
+Inicie o QGIS e carregue o arquivo de projeto [qgis_project/Projeto-SINOP.qgz](qgis_project/Projeto-SINOP.qgz).
 
 ---
 
 ## 👤 Autor
 **Jakson Pascoal**
 * GitHub: [@Jk-Pascoal](https://github.com/Jk-Pascoal)
-* Localização: Sinop-MT, Brasil 🇧🇷
 
 ---
 

@@ -1,5 +1,7 @@
 # Sinop Agro-GIS — Data Science Geoespacial aplicada à fronteira agrícola
 
+> As correlações usam 25 valores anuais transcritos no gerador do notebook; não constituem validação independente da fonte nem prova de conversão direta de pixels.
+
 Este documento apresenta o projeto **Sinop Agro-GIS** sob a perspectiva de um caso de portfólio profissional (Case Study), destacando o valor de negócios, as decisões de engenharia de dados, geoprocessamento e os impactos analíticos obtidos.
 
 ---
@@ -48,12 +50,12 @@ A execução técnica do case seguiu sete fases principais estruturadas sob uma 
 
 ## 🏆 Principais Insights
 * **Soja no território em 2024:** 42,6% da área total (169.852 ha).
-* **Floresta remanescente em 2024:** 36,2% (129.179 ha).
-* **Correlação floresta × soja:** -0,984, demonstrando uma dinâmica quase perfeitamente espelhada de conversão direta de solo.
-* **Retração Vegetal:** A floresta perdeu 114.321 ha entre 2000 e 2024.
+* **Floresta remanescente em 2024:** 36,2% (144.652 ha na classe Forest; formação florestal: 129.179 ha, 32,4%).
+* **Correlação floresta × soja:** -0,9937, indicando associação temporal negativa, sem demonstrar causalidade ou transição direta de pixels.
+* **Retração Vegetal:** A floresta perdeu 114.321 ha de formação florestal entre 2000 e 2024.
 * **Expansão Agrícola:** A soja cresceu 137.852 ha entre 2000 e 2024.
-* **Malha Viária Mapeada:** 1.842 km, divididos em 6.394 segmentos de via.
-* **Vetor Federal:** 63,9 km da BR-163 mapeados dentro do território de Sinop-MT.
+* **Malha Viária Principal Filtrada:** 1.842 km, divididos em 6.394 segmentos de via.
+* **Vetor Federal:** 72,82 km da BR-163 mapeados dentro do território de Sinop-MT.
 * **Dependência do Solo:** 66,7% das vias são estradas de terra (Tracks). Isso significa que dois terços do escoamento dependem de infraestrutura vulnerável ao período chuvoso.
 * **Dinâmica do Duplo Cultivo (Safrinha):** O milho safrinha é cultivado na mesma área de solo que a soja após a primeira colheita. Isso elucida o paradoxo de o milho produzir quase o mesmo volume que a soja ocupando 39% a menos de área no mapeamento espacial físico.
 

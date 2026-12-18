@@ -1,5 +1,7 @@
 # Walkthrough — Alterações Realizadas no Sinop Agro-GIS
 
+> Registro histórico preservado para rastreabilidade; não representa necessariamente o estado atual. Consulte README, metodologia e limitações para a interpretação vigente.
+
 Este documento resume as implementações realizadas para dinamizar os dados e processar a infraestrutura logística do município de Sinop-MT.
 
 ---
@@ -7,14 +9,14 @@ Este documento resume as implementações realizadas para dinamizar os dados e p
 ## 🛠️ Modificações Realizadas
 
 ### 1. 📂 Dinamização de Dados Históricos do IBGE
-*   **[producao_ibge.csv](file:///C:/Users/Administrador/Documents/Projeto-SINOP/data/producao_agricola/producao_ibge.csv)**: Criado com todos os dados históricos de safras de Soja, Milho e Algodão (2010–2023) retirados do notebook.
-*   **[05_producao_ibge_sidra.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/05_producao_ibge_sidra.ipynb)**: Atualizado para ler o CSV criado dinamicamente, eliminando as listas de dados fixas em código.
+*   **[producao_ibge.csv](../data/raw/producao_agricola/producao_ibge.csv)**: Criado com todos os dados históricos de safras de Soja, Milho e Algodão (2010–2023) retirados do notebook.
+*   **[05_producao_ibge_sidra.ipynb](../notebooks/05_producao_ibge_sidra.ipynb)**: Atualizado para ler o CSV criado dinamicamente, eliminando as listas de dados fixas em código.
 
 ### 2. 🛣️ Correção de Download da Malha Viária
-*   **[download_dados.py](file:///C:/Users/Administrador/Documents/Projeto-SINOP/scripts/download_dados.py)**: Corrigida a URL do Geofabrik adicionando o termo `-free` para o arquivo compactado das rodovias do Centro-Oeste (`centro-oeste-latest-free.shp.zip`).
+*   **[download_dados.py](../scripts/download_dados.py)**: Corrigida a URL do Geofabrik adicionando o termo `-free` para o arquivo compactado das rodovias do Centro-Oeste (`centro-oeste-latest-free.shp.zip`).
 
 ### 3. 🗺️ Processamento da Infraestrutura Logística de Sinop
-*   **[processa_logistica.py](file:///C:/Users/Administrador/Documents/Projeto-SINOP/scripts/processa_logistica.py)**: Desenvolvido script de processamento espacial que:
+*   **[processa_logistica.py](../scripts/processa_logistica.py)**: Desenvolvido script de processamento espacial que:
     - Carrega o limite de Sinop (`sinop_recorte.shp`).
     - Lê os shapefiles gerais de rodovias, ferrovias e POIs baixados.
     - Executa o recorte espacial (`gpd.clip`) restrito a Sinop.
@@ -22,7 +24,7 @@ Este documento resume as implementações realizadas para dinamizar os dados e p
     - Exporta camadas limpas para `data/malha_viaria/`.
 
 ### 4. ⚙️ Script de Coordenação em Segundo Plano
-*   **[wait_and_process.py](file:///C:/Users/Administrador/.gemini/antigravity-cli/scratch/wait_and_process.py)**: Script em segundo plano que aguarda a conclusão do download do arquivo de 478MB realizado pelo `curl.exe`, realiza a extração do ZIP e executa automaticamente a extração/filtro espacial das camadas de Sinop.
+*   **`wait_and_process.py` (script histórico não versionado)**: Script em segundo plano que aguarda a conclusão do download do arquivo de 478MB realizado pelo `curl.exe`, realiza a extração do ZIP e executa automaticamente a extração/filtro espacial das camadas de Sinop.
 
 ---
 
@@ -41,8 +43,8 @@ Este documento resume as implementações realizadas para dinamizar os dados e p
 ## 🛠️ Modificações Realizadas (Fase 2)
 
 ### 1. 📂 Notebook de Análise Temporal Integrada
-*   **[06_analise_temporal.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/06_analise_temporal.ipynb)**: Criado notebook para correlacionar a evolução física (MapBiomas) e estatística (IBGE PAM).
-*   **[generate_notebook_06.py](file:///C:/Users/Administrador/Documents/Projeto-SINOP/scripts/generate_notebook_06.py)**: Script gerador programático usando nbformat.
+*   **[06_analise_temporal.ipynb](../notebooks/06_analise_temporal.ipynb)**: Criado notebook para correlacionar a evolução física (MapBiomas) e estatística (IBGE PAM).
+*   **[generate_notebook_06.py](../scripts/generate_notebook_06.py)**: Script gerador programático usando nbformat.
 
 ### 2. 📈 Geração e Exportação de Novos Gráficos
 *   `13_analise_temporal_integrada.png`: Gráfico de dois eixos confrontando o desmatamento físico e o aumento da produção de soja.
@@ -64,8 +66,8 @@ Este documento resume as implementações realizadas para dinamizar os dados e p
 ## 🛠️ Modificações Realizadas (Fase 3)
 
 ### 1. 📂 Notebook de Análise da Malha Viária
-*   **[07_logistica_infraestrutura.ipynb](file:///C:/Users/Administrador/Documents/Projeto-SINOP/notebooks/07_logistica_infraestrutura.ipynb)**: Criado notebook para calcular as métricas espaciais e gerar a representação cartográfica da malha viária de Sinop.
-*   **[generate_notebook_07.py](file:///C:/Users/Administrador/Documents/Projeto-SINOP/scripts/generate_notebook_07.py)**: Script gerador programático para o notebook 07.
+*   **[07_logistica_infraestrutura.ipynb](../notebooks/07_logistica_infraestrutura.ipynb)**: Criado notebook para calcular as métricas espaciais e gerar a representação cartográfica da malha viária de Sinop.
+*   **[generate_notebook_07.py](../scripts/generate_notebook_07.py)**: Script gerador programático para o notebook 07.
 
 ### 2. 🗺️ Geração e Exportação do Mapa Viário
 *   `15_malha_viaria_sinop.png`: Mapa temático da malha viária de Sinop-MT, destacando a rodovia federal BR-163 (eixo principal) e as estaduais/locais sobre um canvas escuro estruturado.
@@ -89,7 +91,7 @@ Este documento resume as implementações realizadas para dinamizar os dados e p
 ## 🛠️ Modificações Realizadas (Fase 4)
 
 ### 1. 📂 Publicação do Mapa Interativo no GitHub Pages
-*   **[index.html](file:///C:/Users/Administrador/Documents/Projeto-SINOP/index.html)**: Criada cópia do mapa interativo Folium na raiz do projeto para publicação automática via GitHub Pages.
+*   **[index.html](../index.html)**: Criada cópia do mapa interativo Folium na raiz do projeto para publicação automática via GitHub Pages.
 
 ---
 
