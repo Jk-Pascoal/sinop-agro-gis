@@ -6,7 +6,7 @@ Esta pasta contém conjuntos de dados espaciais e tabulares consolidados, após 
 
 ## 📋 Modelo de Controle de Métricas (`metricas_finais_template.csv`)
 
-O arquivo [metricas_finais_template.csv](file:///C:/Users/Administrador/Documents/Projeto-SINOP/data/processed/metricas_finais_template.csv) padroniza a exportação final dos dados de cobertura do solo (MapBiomas) e das estatísticas de produção agrícola municipal (IBGE/SIDRA).
+O arquivo [metricas_finais_template.csv](../../data/processed/metricas_finais_template.csv) padroniza a exportação final dos dados de cobertura do solo (MapBiomas) e das estatísticas de produção agrícola municipal (IBGE/SIDRA).
 
 ### Estrutura do Cabeçalho:
 `ano,classe_uso_solo,area_ha,area_pct,cultura,area_plantada_ha,producao_t,rendimento,fonte,data_processamento,observacoes`

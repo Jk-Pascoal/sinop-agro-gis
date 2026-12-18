@@ -103,7 +103,7 @@ Dados Faltando (Críticos):
 ═══════════════════════════════════════════════════════════════════════════════
 
 No Terminal:
-  $ cd c:\Users\Administrador\Documents\Projeto-SINOP
+  $ cd sinop-agro-gis
   $ python scripts/guia_download_manual.py        # Ver instruções
   $ python scripts/download_dados.py              # Tentar novos downloads
   $ jupyter notebook notebooks/                   # Abrir Jupyter
@@ -114,9 +114,9 @@ No QGIS:
   3. Use Timeline plugin para série temporal
 
 Navegação:
-  • Raiz: c:\Users\Administrador\Documents\Projeto-SINOP
-  • Dados: c:\Users\Administrador\Documents\Projeto-SINOP\data
-  • Mapas: c:\Users\Administrador\Documents\Projeto-SINOP\maps\exportados
+  • Raiz: .
+  • Dados: .\data
+  • Mapas: .\maps\exportados
 
 ═══════════════════════════════════════════════════════════════════════════════
 📝 ARQUIVOS CRIADOS/MODIFICADOS
