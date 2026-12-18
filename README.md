@@ -18,7 +18,7 @@ Como a expansão agrícola alterou o território de Sinop-MT entre 2000 e 2024, 
 ---
 
 ## 📝 Sumário Executivo
-Em 24 anos, Sinop-MT consolidou uma transição territorial marcada pela substituição de floresta por soja. Em 2024, a soja ocupa 42,6% do território municipal, enquanto a floresta remanescente representa 36,2%. A correlação de Pearson entre floresta e soja é de -0,9937, indicando uma dinâmica quase espelhada entre retração florestal e expansão agrícola. A análise logística também revela 1.842 km de malha viária principal filtrada, com forte dependência de estradas de terra, criando oportunidades para análises de rede, custo de escoamento e priorização de infraestrutura.
+Entre 2000 e 2024, as séries transcritas indicam retração da formação florestal e expansão da soja. Em 2024, a soja ocupa 42,6% do território municipal, enquanto a floresta remanescente representa 36,2%. A correlação de Pearson entre formação florestal e soja é de -0,9937, indicando uma dinâmica quase espelhada entre retração florestal e expansão agrícola. A análise logística também revela 1.842 km de malha viária principal filtrada, com forte dependência de estradas de terra, criando oportunidades para análises de rede, custo de escoamento e priorização de infraestrutura.
 
 ---
 
@@ -27,12 +27,12 @@ Em 24 anos, Sinop-MT consolidou uma transição territorial marcada pela substit
 Confira o [dashboard](https://jk-pascoal.github.io/sinop-agro-gis/), o [case de portfólio](PORTFOLIO_CASE.md) e as [fontes e limitações](docs/limitations.md). O coeficiente de Pearson foi recalculado a partir dos 25 pares anuais publicados em `scripts/generate_notebook_06.py` (não de uma nova extração independente do MapBiomas). A classe agregada Forest não é a mesma que Forest Formation. A extensão viária principal filtrada é distinta da extensão bruta OSM.
 * **Soja no território em 2024:** 42,6% (169.852 ha).
 * **Floresta remanescente em 2024:** 36,2% (144.652 ha na classe Forest; formação florestal: 129.179 ha, 32,4%).
-* **Correlação floresta × soja:** -0,9937 (relação espelhada).
-* **Floresta perdeu 114.321 ha de formação florestal** entre 2000 e 2024.
+* **Correlação formação florestal × soja:** -0,9937 (relação espelhada).
+* **Formação florestal perdeu 114.321 ha** entre 2000 e 2024.
 * **Soja cresceu 137.852 ha** entre 2000 e 2024.
-* **Malha viária mapeada:** 1.842 km.
+* **Malha viária principal filtrada:** 1.842 km.
 * **6.394 segmentos de via** identificados.
-* **72,82 km da BR-163** dentro do município.
+* **72,82 km da BR-163** em eixo simplificado, conforme metodologia publicada.
 * **66,7% das vias** são estradas de terra.
 * O milho safrinha cresce na mesma terra da soja após a primeira colheita, explicando a aparente diferença entre área mapeada e produção.
 
@@ -100,7 +100,7 @@ A análise foi executada de acordo com as seguintes etapas estruturadas:
 ---
 
 ## ⚠️ Limitações
-* **Correlação não implica causalidade:** A correlação negativa de Pearson entre soja e floresta descreve a dinâmica de substituição de cobertura, mas a causalidade depende de fatores históricos e socioeconômicos.
+* **Correlação não implica causalidade:** A correlação negativa de Pearson entre soja e formação florestal descreve associação temporal; conversão espacial direta e causalidade exigem investigação adicional.
 * **Resolução espacial:** A resolução de 30 m do MapBiomas Collection 10.1 pode suavizar pequenas feições territoriais.
 * **Classificação de pixels dominantes:** A classe dominante de uso em cada pixel de 30 m pode ocultar usos secundários, como no caso da safrinha (onde a soja é classificada como cultura primária anual).
 * **Completude viária:** A malha viária do OpenStreetMap via Geofabrik depende de mapeamento comunitário e pode apresentar incompletudes regionais.
